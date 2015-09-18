@@ -52,8 +52,8 @@ Get ahead of the game (and be able to load this page on your computer) by creati
 * Who uses it in 2015?
 
 ## OK. Let's Install Some Tools
-* [XAMPP Portable](http://portableapps.com/apps/development/xampp)
-* [Sublime Text 3 Portable](http://www.sublimetext.com/3)
+* [XAMPP Portable](http://portableapps.com/apps/development/xampp) - [Download](http://bucksphp.com/assets/xampp-win32-5.6.12-0-VC11-installer.exe)
+* [Sublime Text 3 Portable](http://www.sublimetext.com/3) - [Download](http://bucksphp.com/assets/Sublime%20Text%20Build%203083.zip)
 
 ```php
 <?php echo 'hello, world!'; ?>
