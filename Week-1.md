@@ -96,6 +96,9 @@ Get ahead of the game (and be able to load this page on your computer) by creati
 ## Related Chapters in the Book
 * 1-5
 
+## This week's code
+* https://github.com/bucksphp/bucksphp/releases/tag/week1
+
 ## Lab Time
 * Pick your project
   - website for your business
