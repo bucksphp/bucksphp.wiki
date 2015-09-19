@@ -41,3 +41,36 @@ Cattitude84 sells custom designed cat t-shirts on Etsy. He loves his Etsy store,
 * Create an account on github.com. Leave a comment on a line of my code from this week that you'd like to know more about.
   - *(Link to this week's code to come)*
 * Read chapter 25 in the book and/or [the Wikipedia article on MySQL](https://en.wikipedia.org/wiki/MySQL)
+
+## Project Spec
+cattitude site spec
+
+* common elements
+	- header
+		- logo
+		- navigation
+			- contact
+			- about us
+	- footer
+		- smaller navigation links
+
+* index page
+	- title of website
+	- thumbnails
+	- title or name of shirts
+	- links to product detail pages
+
+* product detail page
+	- larger product photo
+	- name of product
+	- extended description
+	- link to buy the product elsewhere
+
+* contact page
+	- blurb with contact info
+	- contact form
+		- sends email to site owner
+
+* about us page
+	- photo
+	- blurb about site owner
