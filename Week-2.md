@@ -10,7 +10,7 @@ Cattitude84 sells custom designed cat t-shirts on Etsy. He loves his Etsy store,
 * Create project spec
 * [Download images](http://bucksphp.com/assets/week2-images.zip)
 * Create index page
-* Style index page with Bootstrap
+* Style index page with [Bootstrap](http://getbootstrap.com/)
 * Create a single product page
 * Make product page dynamic
 * Make index page dynamic
@@ -44,9 +44,7 @@ https://github.com/bucksphp/bucksphp/tree/week2
 * Read chapter 25 in the book and/or [the Wikipedia article on MySQL](https://en.wikipedia.org/wiki/MySQL)
 
 
-## Project Spec
-cattitude site spec
-
+## Cattitude84 Project Spec
 * common elements
 	- header
 		- logo
@@ -55,29 +53,25 @@ cattitude site spec
 			- about us
 	- footer
 		- smaller navigation links
-
 * index page
 	- title of website
 	- thumbnails
 	- title or name of shirts
 	- links to product detail pages
-
 * product detail page
 	- larger product photo
 	- name of product
 	- extended description
 	- link to buy the product elsewhere
-
 * contact page
 	- blurb with contact info
 	- contact form
 		- sends email to site owner
-
 * about us page
 	- photo
 	- blurb about site owner
 
-## Site Links
+## Links from class
 * Dev site: http://192.168.26.161/cattitude84/
 * Data: http://192.168.26.161/cattitude84/includes/data.phps
 * Live site: http://bucksphp.com/cattitude84/
