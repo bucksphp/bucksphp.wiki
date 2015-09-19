@@ -39,7 +39,8 @@ Cattitude84 sells custom designed cat t-shirts on Etsy. He loves his Etsy store,
 
 ## Homework
 * Create an account on github.com. Leave a comment on a line of my code from this week that you'd like to know more about.
-  - *(Link to this week's code to come)*
+  - This week's code: 
+https://github.com/bucksphp/bucksphp/tree/week2
 * Read chapter 25 in the book and/or [the Wikipedia article on MySQL](https://en.wikipedia.org/wiki/MySQL)
 
 
@@ -76,6 +77,7 @@ cattitude site spec
 	- photo
 	- blurb about site owner
 
-## Dev Links
+## Site Links
 * Dev site: http://192.168.26.161/cattitude84/
 * Data: http://192.168.26.161/cattitude84/includes/data.phps
+* Live site: http://bucksphp.com/cattitude84/
