@@ -42,6 +42,8 @@ Cattitude84 sells custom designed cat t-shirts on Etsy. He loves his Etsy store,
   - *(Link to this week's code to come)*
 * Read chapter 25 in the book and/or [the Wikipedia article on MySQL](https://en.wikipedia.org/wiki/MySQL)
 
+*TEST
+
 ## Project Spec
 cattitude site spec
 
