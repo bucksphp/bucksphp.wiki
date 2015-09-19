@@ -75,5 +75,6 @@ cattitude site spec
 	- photo
 	- blurb about site owner
 
-## Dev Site Link
-http://192.168.26.161/cattitude84/
+## Dev Links
+* Dev site: http://192.168.26.161/cattitude84/
+* Data: http://192.168.26.161/cattitude84/includes/data.phps
