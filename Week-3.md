@@ -47,3 +47,6 @@
 
 ## Homework
 * [Learn SQL on Codecademy](https://www.codecademy.com/courses/learn-sql)
+
+## Database dump
+* [bucksphp_store.sql](https://gist.githubusercontent.com/anonymous/0e4ebd4c488c4c4b1c97/raw/eadbf486f45182b9f32dce56668d6257701310bc/bucksphp_store.sql)
