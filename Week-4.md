@@ -1,5 +1,6 @@
 ## Picking up where we left off
 * Start with [last week's code](https://github.com/bucksphp/bucksphp/archive/week3.zip)
+* And [this database dump](https://raw.githubusercontent.com/bucksphp/bucksphp/7a352d4769d2ff1836045eff53b57f17f2aaa500/db/bucksphp_store.sql)
 
 ## This week's mission
 Convert Cattitude84's website into a functional ecommerce store.
