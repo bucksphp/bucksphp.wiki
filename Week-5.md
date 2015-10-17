@@ -33,7 +33,7 @@
 * Create admin/products.php
 * **C**reate action
 * **R**ead actions
-* **U**update action
+* **U**pdate action
 * **D**elete action
 
 ## Bonus: File Uploads
