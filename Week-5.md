@@ -44,3 +44,5 @@
 
 ## Homework
 What do you want to know about that we haven't covered yet? [Email me](mailto:ken@37i.net) your questions and we'll talk about them next week.
+
+*([Here's what we've got so far.](https://github.com/bucksphp/bucksphp/wiki/Week-6))*
