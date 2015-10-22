@@ -7,4 +7,5 @@
 * MVC
 * PHP Frameworks
 * Multiple file uploads
-* *What else???*
+
+[Let me know](mailto:ken@37i.net) what else you'd like to talk about!
